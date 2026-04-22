@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yahya Günsür MTAL - Dijital Pano</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ========== EKRAN 1: KARŞILAMA / ANA EKRAN ========== -->
+<section class="screen active" id="screen-welcome">
+    <div class="screen-bg school-bg"></div>
+    <div class="overlay-dark"></div>
+
+    <!-- Üst Bar -->
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <img src="https://yahyagunsur.meb.k12.tr/tema/tema/4/image/meblogo.png" alt="MEB Logo" class="meb-logo" onerror="this.src='https://www.meb.gov.tr/theme/files/images/meb-logo.png'">
+        </div>
+        <div class="top-bar-center">
+            <span class="ministry-text">T.C. MİLLÎ EĞİTİM BAKANLIĞI</span>
+            <span class="location-text">MERSİN / YENİŞEHİR</span>
+        </div>
+        <div class="top-bar-right">
+            <div class="clock-widget">
+                <div class="clock-time" id="clock">00:00:00</div>
+                <div class="clock-date" id="date">--</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Ana İçerik -->
+    <main class="welcome-content">
+        <div class="school-logo-area">
+            <div class="school-emblem">
+                <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2016_01/07082858_201311612340865.jpg" 
+                     alt="Okul Logosu" class="school-logo-img"
+                     onerror="this.style.display='none'; this.parentElement.classList.add('no-img')">
+            </div>
+        </div>
+        <div class="welcome-text-area">
+            <h1 class="school-name-main">YAHYA GÜNSÜR</h1>
+            <h2 class="school-type">MESLEKİ VE TEKNİK ANADOLU LİSESİ</h2>
+            <div class="welcome-divider"></div>
+            <p class="welcome-subtitle">Geleceğe Mesleğinizle Hazırlanın</p>
+        </div>
+
+        <!-- İstatistikler -->
+        <div class="stats-row">
+            <div class="stat-card">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span class="stat-number">108</span>
+                <span class="stat-label">Öğretmen</span>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-user-graduate"></i>
+                <span class="stat-number">937</span>
+                <span class="stat-label">Öğrenci</span>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-door-open"></i>
+                <span class="stat-number">40</span>
+                <span class="stat-label">Derslik</span>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-tools"></i>
+                <span class="stat-number">27</span>
+                <span class="stat-label">Atölye</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Alt Bilgi Şeridi -->
+    <footer class="bottom-ticker">
+        <div class="ticker-label"><i class="fas fa-bell"></i> DUYURULAR</div>
+        <div class="ticker-wrapper">
+            <div class="ticker-content" id="ticker-1">
+                <span>📢 Veli Ziyaretleri Randevusu Hakkında - Randevu alınız</span>
+                <span>📢 2025-2026 Eğitim Öğretim Yılı 2.Dönem 1.Ortak Yazılı Sınav Takvimi yayınlandı</span>
+                <span>📢 Okulumuz Pansiyonuna 2025-2026 Yılı Yerleşen Öğrenci Listesi güncellendi</span>
+                <span>🌐 Web: yahyagunsur.meb.k12.tr | 📞 Tel: 0 324 473 27 67</span>
+                <span>📍 DENİZ MAHALLESİ İSMET İNÖNÜ BULVARI NO:225 YENİŞEHİR / MERSİN</span>
+            </div>
+        </div>
+    </footer>
+</section>
+
+<!-- ========== EKRAN 2: HABERLER ========== -->
+<section class="screen" id="screen-news">
+    <div class="screen-bg news-bg"></div>
+    <div class="overlay-dark"></div>
+
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <img src="https://yahyagunsur.meb.k12.tr/tema/tema/4/image/meblogo.png" alt="MEB Logo" class="meb-logo" onerror="this.src='https://www.meb.gov.tr/theme/files/images/meb-logo.png'">
+        </div>
+        <div class="top-bar-center">
+            <span class="ministry-text">T.C. MİLLÎ EĞİTİM BAKANLIĞI</span>
+            <span class="location-text">MERSİN / YENİŞEHİR</span>
+        </div>
+        <div class="top-bar-right">
+            <div class="clock-widget">
+                <div class="clock-time" id="clock2">00:00:00</div>
+                <div class="clock-date" id="date2">--</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-main">
+        <div class="section-header">
+            <div class="section-icon"><i class="fas fa-newspaper"></i></div>
+            <h2 class="section-title">OKUL HABERLERİ</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="news-grid">
+            <div class="news-card featured">
+                <div class="news-img-wrap">
+                    <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_04/k_9156b971ff04050f2ee41acf31e020a9.jpg" 
+                         alt="Kapadokya Gezisi" class="news-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                </div>
+                <div class="news-info">
+                    <span class="news-tag">GEZİ</span>
+                    <h3>Okulumuz Kapadokya Gezisi Düzenledi</h3>
+                    <p>Öğrencilerimiz tarihi Kapadokya'yı keşfederek kültürel zenginliklerimizi yerinde gözlemledi.</p>
+                    <span class="news-date"><i class="far fa-calendar-alt"></i> 2026</span>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-img-wrap">
+                    <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_01/k_31bbc2d292061e3f675b1134026af5b4.jpg" 
+                         alt="Kayseri Gezisi" class="news-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                </div>
+                <div class="news-info">
+                    <span class="news-tag">GEZİ</span>
+                    <h3>Kayseri Erciyes Gezisi</h3>
+                    <p>Öğrencilerimiz Kayseri ve Erciyes'i ziyaret etti.</p>
+                    <span class="news-date"><i class="far fa-calendar-alt"></i> 2026</span>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-img-wrap">
+                    <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_02/k_0bac61335461e75721bd21d1b96636e0.jpg" 
+                         alt="TÜBİTAK" class="news-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                </div>
+                <div class="news-info">
+                    <span class="news-tag">BAŞARI</span>
+                    <h3>TÜBİTAK'ta Bölge Finaline Girdik</h3>
+                    <p>2204-A yarışmasında 2 proje ile bölge finaline katılmaya hak kazandık.</p>
+                    <span class="news-date"><i class="far fa-calendar-alt"></i> 2026</span>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-img-wrap">
+                    <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_02/k_e164e2d87ba64458e5b2815dabb79f13.jpg" 
+                         alt="Seminer" class="news-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                </div>
+                <div class="news-info">
+                    <span class="news-tag">ETKİNLİK</span>
+                    <h3>İş Arama Becerileri Semineri</h3>
+                    <p>Öğrencilerimize yönelik iş dünyasına hazırlık semineri düzenlendi.</p>
+                    <span class="news-date"><i class="far fa-calendar-alt"></i> 2026</span>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-img-wrap">
+                    <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_02/k_1e45ab3d3af01e7b66ad56d5bff3fbce.jpg" 
+                         alt="Ziyaret" class="news-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                </div>
+                <div class="news-info">
+                    <span class="news-tag">ZİYARET</span>
+                    <h3>İlçe Milli Eğitim Müdürü Ziyareti</h3>
+                    <p>Sayın Ali Uçar okulumuzu ziyaret ederek çalışmaları inceledi.</p>
+                    <span class="news-date"><i class="far fa-calendar-alt"></i> 2026</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bottom-ticker">
+        <div class="ticker-label"><i class="fas fa-newspaper"></i> HABERLER</div>
+        <div class="ticker-wrapper">
+            <div class="ticker-content" id="ticker-2">
+                <span>📰 Kapadokya Gezisi - Öğrencilerimiz tarihi mekânları keşfetti</span>
+                <span>🏆 TÜBİTAK 2204-A Bölge Finaline Katılmaya Hak Kazandık!</span>
+                <span>🎓 İş Arama Becerileri Semineri düzenlendi</span>
+                <span>👔 Yenişehir İlçe MEM Müdürü okulumuzu ziyaret etti</span>
+                <span>🥇 Ulusal Logo ve Afiş Yarışması'nda Türkiye 3.sü olduk!</span>
+            </div>
+        </div>
+    </footer>
+</section>
+
+<!-- ========== EKRAN 3: ALANLARIMIZ ========== -->
+<section class="screen" id="screen-departments">
+    <div class="screen-bg dept-bg"></div>
+    <div class="overlay-dark"></div>
+
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <img src="https://yahyagunsur.meb.k12.tr/tema/tema/4/image/meblogo.png" alt="MEB Logo" class="meb-logo" onerror="this.src='https://www.meb.gov.tr/theme/files/images/meb-logo.png'">
+        </div>
+        <div class="top-bar-center">
+            <span class="ministry-text">T.C. MİLLÎ EĞİTİM BAKANLIĞI</span>
+            <span class="location-text">MERSİN / YENİŞEHİR</span>
+        </div>
+        <div class="top-bar-right">
+            <div class="clock-widget">
+                <div class="clock-time" id="clock3">00:00:00</div>
+                <div class="clock-date" id="date3">--</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-main">
+        <div class="section-header">
+            <div class="section-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h2 class="section-title">ALANLARIMIZ</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="dept-grid">
+            <div class="dept-card" style="--accent:#1e88e5;">
+                <div class="dept-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="dept-body">
+                    <h3>Bilişim Teknolojileri</h3>
+                    <p>Yazılım geliştirme, ağ yönetimi, siber güvenlik ve web programcılığı alanlarında nitelikli meslek elemanı yetiştirir.</p>
+                    <div class="dept-branches">
+                        <span>Ağ İşletmenliği</span>
+                        <span>Web Programcılığı</span>
+                        <span>Veritabanı Programcılığı</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dept-card" style="--accent:#f57c00;">
+                <div class="dept-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="dept-body">
+                    <h3>Elektrik-Elektronik Teknolojisi</h3>
+                    <p>Elektrik tesisat, endüstriyel bakım-onarım, güvenlik sistemleri alanında teknik uzman yetiştirir.</p>
+                    <div class="dept-branches">
+                        <span>Elektrik Tesisatları</span>
+                        <span>Endüstriyel Bakım</span>
+                        <span>Güvenlik Sistemleri</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dept-card" style="--accent:#43a047;">
+                <div class="dept-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="dept-body">
+                    <h3>Muhasebe ve Finansman</h3>
+                    <p>Bilgisayarlı muhasebe, dış ticaret ve finans alanlarında uzman meslek elemanı yetiştirir.</p>
+                    <div class="dept-branches">
+                        <span>Bilgisayarlı Muhasebe</span>
+                        <span>Dış Ticaret</span>
+                        <span>Finans Hizmetleri</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dept-card" style="--accent:#8e24aa;">
+                <div class="dept-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="dept-body">
+                    <h3>Grafik ve Fotoğrafçılık</h3>
+                    <p>Görsel iletişim, tasarım ve fotoğrafçılık alanında yaratıcı meslek elemanı yetiştirir.</p>
+                    <div class="dept-branches">
+                        <span>Grafik Tasarım</span>
+                        <span>Fotoğrafçılık</span>
+                        <span>Görsel Sanatlar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bottom-ticker">
+        <div class="ticker-label"><i class="fas fa-info-circle"></i> BİLGİ</div>
+        <div class="ticker-wrapper">
+            <div class="ticker-content" id="ticker-3">
+                <span>💻 Bilişim Teknolojileri - Dijital dünyaya adım at!</span>
+                <span>⚡ Elektrik-Elektronik Teknolojisi - Teknolojinin gücünü keşfet!</span>
+                <span>📊 Muhasebe ve Finansman - İş dünyasının vazgeçilmezi ol!</span>
+                <span>🎨 Grafik ve Fotoğrafçılık - Yaratıcılığını mesleğe dönüştür!</span>
+                <span>🌐 Detaylı bilgi: yahyagunsur.meb.k12.tr</span>
+            </div>
+        </div>
+    </footer>
+</section>
+
+<!-- ========== EKRAN 4: OKUL FOTOĞRAF GALERİSİ ========== -->
+<section class="screen" id="screen-gallery">
+    <div class="screen-bg gallery-bg"></div>
+    <div class="overlay-dark"></div>
+
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <img src="https://yahyagunsur.meb.k12.tr/tema/tema/4/image/meblogo.png" alt="MEB Logo" class="meb-logo" onerror="this.src='https://www.meb.gov.tr/theme/files/images/meb-logo.png'">
+        </div>
+        <div class="top-bar-center">
+            <span class="ministry-text">T.C. MİLLÎ EĞİTİM BAKANLIĞI</span>
+            <span class="location-text">MERSİN / YENİŞEHİR</span>
+        </div>
+        <div class="top-bar-right">
+            <div class="clock-widget">
+                <div class="clock-time" id="clock4">00:00:00</div>
+                <div class="clock-date" id="date4">--</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-main">
+        <div class="section-header">
+            <div class="section-icon"><i class="fas fa-images"></i></div>
+            <h2 class="section-title">OKUL FOTOĞRAF GALERİSİ</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item large">
+                <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_04/k_9156b971ff04050f2ee41acf31e020a9.jpg" 
+                     alt="Okul Etkinliği" class="gallery-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                <div class="gallery-caption">Kapadokya Gezisi 2026</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_01/k_31bbc2d292061e3f675b1134026af5b4.jpg" 
+                     alt="Okul Etkinliği" class="gallery-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                <div class="gallery-caption">Kayseri Gezisi</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_02/k_0bac61335461e75721bd21d1b96636e0.jpg" 
+                     alt="Seminer" class="gallery-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                <div class="gallery-caption">Seminer Etkinliği</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_02/k_e164e2d87ba64458e5b2815dabb79f13.jpg" 
+                     alt="Etkinlik" class="gallery-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                <div class="gallery-caption">Okul Etkinliği</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2026_02/k_1e45ab3d3af01e7b66ad56d5bff3fbce.jpg" 
+                     alt="Ziyaret" class="gallery-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                <div class="gallery-caption">Müdür Ziyareti</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://yahyagunsur.meb.k12.tr/meb_iys_dosyalar/33/13/967767/resimler/2025_02/20222824_20202811_whatsappimage20250220at16.53.12.jpg" 
+                     alt="Bilişim Atölyesi" class="gallery-img" onerror="this.parentElement.classList.add('no-img-bg')">
+                <div class="gallery-caption">Bilişim Atölyesi</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bottom-ticker">
+        <div class="ticker-label"><i class="fas fa-camera"></i> GALERİ</div>
+        <div class="ticker-wrapper">
+            <div class="ticker-content" id="ticker-4">
+                <span>📸 Tüm fotoğraflar için: yahyagunsur.meb.k12.tr/icerikler/listele_fotograf-galerisi</span>
+                <span>🎓 Okulumuz; Derslik:40 | Atölye:27 | Spor Salonu:1 | Konferans Salonu:1 | Kütüphane:2</span>
+                <span>📚 Kütüphane Kitap Sayısı: 5.500 | Yemekhane ve Revir mevcuttur</span>
+                <span>🏫 Öğretim Şekli: Tam gün tam yıl | Çalışma Saatleri: 07:50 - 16:40</span>
+            </div>
+        </div>
+    </footer>
+</section>
+
+<!-- ========== EKRAN 5: İDARİ KADRO ========== -->
+<section class="screen" id="screen-staff">
+    <div class="screen-bg staff-bg"></div>
+    <div class="overlay-dark"></div>
+
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <img src="https://yahyagunsur.meb.k12.tr/tema/tema/4/image/meblogo.png" alt="MEB Logo" class="meb-logo" onerror="this.src='https://www.meb.gov.tr/theme/files/images/meb-logo.png'">
+        </div>
+        <div class="top-bar-center">
+            <span class="ministry-text">T.C. MİLLÎ EĞİTİM BAKANLIĞI</span>
+            <span class="location-text">MERSİN / YENİŞEHİR</span>
+        </div>
+        <div class="top-bar-right">
+            <div class="clock-widget">
+                <div class="clock-time" id="clock5">00:00:00</div>
+                <div class="clock-date" id="date5">--</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-main">
+        <div class="section-header">
+            <div class="section-icon"><i class="fas fa-users"></i></div>
+            <h2 class="section-title">İDARİ KADROMUZ</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="staff-layout">
+            <!-- Müdür -->
+            <div class="staff-director">
+                <div class="staff-card director-card">
+                    <div class="staff-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="staff-title">OKUL MÜDÜRÜ</div>
+                    <div class="staff-name">Adem ÇELİK</div>
+                </div>
+            </div>
+
+            <!-- Müdür Yardımcıları -->
+            <div class="staff-deputies">
+                <div class="deputies-title">MÜDÜR YARDIMCILARI VE BAŞYARDIMCISI</div>
+                <div class="deputies-grid">
+                    <div class="deputy-card">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="dep-name">Ali TİREN</span>
+                        <span class="dep-role">Müdür Başyardımcısı</span>
+                    </div>
+                    <div class="deputy-card">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="dep-name">Didem BAYIR</span>
+                        <span class="dep-role">Müdür Yardımcısı</span>
+                    </div>
+                    <div class="deputy-card">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="dep-name">Bilge TAN</span>
+                        <span class="dep-role">Müdür Yardımcısı</span>
+                    </div>
+                    <div class="deputy-card">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="dep-name">Serdal KOÇAK</span>
+                        <span class="dep-role">Müdür Yardımcısı</span>
+                    </div>
+                    <div class="deputy-card">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="dep-name">Mustafa YAŞAN</span>
+                        <span class="dep-role">Müdür Yardımcısı</span>
+                    </div>
+                    <div class="deputy-card">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="dep-name">Emre MELEMEZ</span>
+                        <span class="dep-role">Müdür Yardımcısı</span>
+                    </div>
+                    <div class="deputy-card">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="dep-name">Ercan BORA</span>
+                        <span class="dep-role">Müdür Yardımcısı</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alan Şefleri -->
+            <div class="alan-sefleri">
+                <div class="alan-title">ALAN ŞEFLERİ</div>
+                <div class="alan-grid">
+                    <div class="alan-card" style="border-color:#1e88e5">
+                        <i class="fas fa-laptop-code" style="color:#1e88e5"></i>
+                        <span>Halil Özgür ÖZ</span>
+                        <small>Bilişim Tek. Alan Şefi</small>
+                    </div>
+                    <div class="alan-card" style="border-color:#f57c00">
+                        <i class="fas fa-bolt" style="color:#f57c00"></i>
+                        <span>M. Alpaslan ÜLKER</span>
+                        <small>Elektrik-El. Alan Şefi</small>
+                    </div>
+                    <div class="alan-card" style="border-color:#43a047">
+                        <i class="fas fa-chart-line" style="color:#43a047"></i>
+                        <span>Nurcan HÖBEK</span>
+                        <small>Muhasebe Alan Şefi</small>
+                    </div>
+                    <div class="alan-card" style="border-color:#8e24aa">
+                        <i class="fas fa-palette" style="color:#8e24aa"></i>
+                        <span>Sevim YAŞLI</span>
+                        <small>Grafik-Foto. Alan Şefi</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bottom-ticker">
+        <div class="ticker-label"><i class="fas fa-info-circle"></i> İLETİŞİM</div>
+        <div class="ticker-wrapper">
+            <div class="ticker-content" id="ticker-5">
+                <span>📞 Telefon: 0 324 473 27 67</span>
+                <span>🌐 Web: https://yahyagunsur.meb.k12.tr</span>
+                <span>📍 DENİZ MAHALLESİ İSMET İNÖNÜ BULVARI NO:225 YENİŞEHİR / MERSİN</span>
+                <span>🚌 Ulaşım: Belediye Otobüsleri 19M, 23M, 116, 74M, 13M | Dolmuşlar da mevcuttur</span>
+                <span>⏰ Çalışma Saatleri: 07:50 - 16:40 | Tam gün tam yıl öğretim</span>
+            </div>
+        </div>
+    </footer>
+</section>
+
+<!-- ========== EKRAN 6: VİZYON & MİSYON ========== -->
+<section class="screen" id="screen-vision">
+    <div class="screen-bg vision-bg"></div>
+    <div class="overlay-gradient"></div>
+
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <img src="https://yahyagunsur.meb.k12.tr/tema/tema/4/image/meblogo.png" alt="MEB Logo" class="meb-logo" onerror="this.src='https://www.meb.gov.tr/theme/files/images/meb-logo.png'">
+        </div>
+        <div class="top-bar-center">
+            <span class="ministry-text">T.C. MİLLÎ EĞİTİM BAKANLIĞI</span>
+            <span class="location-text">MERSİN / YENİŞEHİR</span>
+        </div>
+        <div class="top-bar-right">
+            <div class="clock-widget">
+                <div class="clock-time" id="clock6">00:00:00</div>
+                <div class="clock-date" id="date6">--</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="vision-main">
+        <div class="vision-box">
+            <div class="vision-icon"><i class="fas fa-eye"></i></div>
+            <h2>VİZYONUMUZ</h2>
+            <p>Öğrencilerimizin, kurumumuzdan mezun olduklarında, <strong>iş arayan değil, teklif alan</strong> birer meslek sahibi olmaları; ülke sorunlarına sahip çıkan, vatanını milletini seven, millî değerlerine daima sahip çıkan, kendine güvenli, özgür düşünceli bireyler olarak yetişmesini sağlamak.</p>
+        </div>
+
+        <div class="mission-box">
+            <div class="mission-icon"><i class="fas fa-bullseye"></i></div>
+            <h2>MİSYONUMUZ</h2>
+            <p>Kişinin mutluluğu, toplumun refahı ve ülkenin kalkınması için; <strong>mesleki ve teknik eğitim alanında</strong> iş dünyasının beklentilerine uygun, nitelikli insan gücü yetiştirmek.</p>
+        </div>
+
+        <div class="achievements-box">
+            <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+            <h2>BAŞARILARIMIZDAN</h2>
+            <div class="achievement-list">
+                <div class="achievement-item"><i class="fas fa-medal"></i> TÜBİTAK 2204-A Bölge Finali - 2026</div>
+                <div class="achievement-item"><i class="fas fa-medal"></i> Ulusal Logo Yarışması Türkiye 3.sü - 2025</div>
+                <div class="achievement-item"><i class="fas fa-medal"></i> JUDO Türkiye 1.liği</div>
+                <div class="achievement-item"><i class="fas fa-medal"></i> Okul Sporları İl Birinciliği</div>
+                <div class="achievement-item"><i class="fas fa-medal"></i> Hentbol Genç Erkekler İl 1.liği</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bottom-ticker">
+        <div class="ticker-label"><i class="fas fa-star"></i> BAŞARILAR</div>
+        <div class="ticker-wrapper">
+            <div class="ticker-content" id="ticker-6">
+                <span>🏆 TÜBİTAK 2204-A Bölge Finaline Katılmaya Hak Kazandık - 2026</span>
+                <span>🥉 Ulusal Logo ve Afiş Yarışması Türkiye 3.sü - 2025</span>
+                <span>🥇 JUDO Türkiye 1.liği | Okul Sporları İl Birinciliği</span>
+                <span>🏅 Hentbol Genç Erkekler İl 1.liği | Futsal İlçe 1.liği</span>
+                <span>🌐 Daha fazlası için: yahyagunsur.meb.k12.tr</span>
+            </div>
+        </div>
+    </footer>
+</section>
+
+<!-- ========== EKRAN 7: DUYURULAR ========== -->
+<section class="screen" id="screen-announcements">
+    <div class="screen-bg ann-bg"></div>
+    <div class="overlay-dark"></div>
+
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <img src="https://yahyagunsur.meb.k12.tr/tema/tema/4/image/meblogo.png" alt="MEB Logo" class="meb-logo" onerror="this.src='https://www.meb.gov.tr/theme/files/images/meb-logo.png'">
+        </div>
+        <div class="top-bar-center">
+            <span class="ministry-text">T.C. MİLLÎ EĞİTİM BAKANLIĞI</span>
+            <span class="location-text">MERSİN / YENİŞEHİR</span>
+        </div>
+        <div class="top-bar-right">
+            <div class="clock-widget">
+                <div class="clock-time" id="clock7">00:00:00</div>
+                <div class="clock-date" id="date7">--</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-main">
+        <div class="section-header">
+            <div class="section-icon"><i class="fas fa-bullhorn"></i></div>
+            <h2 class="section-title">DUYURULAR</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="announcements-layout">
+            <div class="ann-list">
+                <div class="ann-item urgent">
+                    <div class="ann-icon"><i class="fas fa-exclamation-circle"></i></div>
+                    <div class="ann-content">
+                        <h3>Veli Ziyaretleri Randevusu Hakkında</h3>
+                        <p>Veli ziyaretleri için randevu sistemini kullanınız. Detaylı bilgi için okul idaresiyle iletişime geçiniz.</p>
+                        <span class="ann-date">Güncel</span>
+                    </div>
+                </div>
+
+                <div class="ann-item">
+                    <div class="ann-icon"><i class="fas fa-calendar-check"></i></div>
+                    <div class="ann-content">
+                        <h3>2025-2026 2.Dönem 1.Ortak Yazılı Sınav Takvimi</h3>
+                        <p>2025-2026 Eğitim Öğretim Yılı 2. Dönem 1. Ortak Yazılı Sınav takvimi yayınlandı.</p>
+                        <span class="ann-date">2026</span>
+                    </div>
+                </div>
+
+                <div class="ann-item">
+                    <div class="ann-icon"><i class="fas fa-list-ul"></i></div>
+                    <div class="ann-content">
+                        <h3>Pansiyon Öğrenci Listesi (1 No'lu Karar)</h3>
+                        <p>2025-2026 Eğitim Öğretim Yılında 1 Nolu Karar ile pansiyona yerleşen öğrenci listesi güncellendi.</p>
+                        <span class="ann-date">2026</span>
+                    </div>
+                </div>
+
+                <div class="ann-item">
+                    <div class="ann-icon"><i class="fas fa-home"></i></div>
+                    <div class="ann-content">
+                        <h3>2025-2026 Pansiyon Yerleşen Öğrenci Listesi</h3>
+                        <p>2025-2026 Eğitim-Öğretim Yılı Okulumuz Pansiyonuna Yerleşen Öğrenci Listesi yayınlandı.</p>
+                        <span class="ann-date">Eylül 2025</span>
+                    </div>
+                </div>
+
+                <div class="ann-item">
+                    <div class="ann-icon"><i class="fas fa-pen-alt"></i></div>
+                    <div class="ann-content">
+                        <h3>Eylül Ayı Sorumluluk Sınavları</h3>
+                        <p>2025-2026 Eğitim-Öğretim Yılı Eylül Ayı Sorumluluk Sınavları programı açıklandı.</p>
+                        <span class="ann-date">2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ann-sidebar">
+                <div class="qr-panel">
+                    <div class="qr-title"><i class="fas fa-globe"></i> Okul Web Sitesi</div>
+                    <div class="qr-url">yahyagunsur.meb.k12.tr</div>
+                    <div class="qr-subtitle">Tüm duyurular için web sitemizi ziyaret ediniz</div>
+                </div>
+                <div class="contact-panel">
+                    <div class="contact-title"><i class="fas fa-phone-alt"></i> İletişim</div>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> 0 324 473 27 67</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Deniz Mah. İsmet İnönü Blv. No:225</p>
+                        <p><i class="fas fa-city"></i> Yenişehir / MERSİN</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bottom-ticker">
+        <div class="ticker-label"><i class="fas fa-bullhorn"></i> DUYURULAR</div>
+        <div class="ticker-wrapper">
+            <div class="ticker-content" id="ticker-7">
+                <span>📢 Veli Ziyaretleri Randevusu Hakkında bilgilendirme yapıldı</span>
+                <span>📋 2025-2026 2.Dönem Ortak Sınav Takvimi yayınlandı</span>
+                <span>🏠 Pansiyon Öğrenci Listesi güncellendi - Kontrol ediniz</span>
+                <span>📝 Eylül Ayı Sorumluluk Sınavları programı açıklandı</span>
+                <span>🌐 Tüm duyurular için: yahyagunsur.meb.k12.tr</span>
+            </div>
+        </div>
+    </footer>
+</section>
+
+<!-- İlerleme Göstergesi -->
+<div class="screen-indicator" id="screen-indicator">
+    <div class="indicator-dot active" data-screen="0"></div>
+    <div class="indicator-dot" data-screen="1"></div>
+    <div class="indicator-dot" data-screen="2"></div>
+    <div class="indicator-dot" data-screen="3"></div>
+    <div class="indicator-dot" data-screen="4"></div>
+    <div class="indicator-dot" data-screen="5"></div>
+    <div class="indicator-dot" data-screen="6"></div>
+</div>
+
+<!-- İlerleme Çubuğu -->
+<div class="progress-bar-wrap">
+    <div class="progress-bar-fill" id="progress-bar"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
