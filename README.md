@@ -7,7 +7,7 @@
 
 ## 🎯 Proje Hakkında
 
-Bu proje, Yahya Günsür Mesleki ve Teknik Anadolu Lisesi için tamamen **etkileşimsiz**, televizyon ekranında yayınlanmak üzere tasarlanmış bir **dijital pano** web sitesidir. Tüm içerik `yahyagunsur.meb.k12.tr` adresindeki resmi okul sitesinden derlenmiştir.
+Bu proje, Yahya Günsür Mesleki ve Teknik Anadolu Lisesi için tamamen **etkileşimsiz**, televizyon ekranında yayınlanmak üzere tasarlanmış bir **dijital pano** web sitesidir. Tüm içerik `yahyagunsur.meb.k12.tr` adresindeki resmi okul sitesinden derlenmiştir.Geliştiren:Selahattin Sarıbay
 
 ---
 
